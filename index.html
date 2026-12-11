@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شركة الاستكشاف | سهرات البوسفور - Istekshaf Travel</title>
+<meta name="description" content="احجز سهرة البوسفور في إسطنبول مع شركة الاستكشاف: السهرة التركية الفاخرة والسهرة الأوروبية. عشاء، عروض، ومواصلات ذهاباً وإياباً.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1533;--navy2:#111f48;--gold:#f2c14e;--gold2:#c9932b;--red:#b3122a;--txt:#f4efe3;--mut:#b9b3a3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--navy);color:var(--txt);line-height:1.7}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+.gold{background:linear-gradient(180deg,#fff3c4,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* top bar */
+.top{background:#060d22;font-size:13px;color:var(--mut);border-bottom:1px solid #ffffff14}
+.top .wrap{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;padding:6px 18px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:#0b1533ee;backdrop-filter:blur(8px);border-bottom:1px solid #f2c14e33}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand b{font-size:20px;font-weight:900}
+.brand small{display:block;font-size:11px;letter-spacing:2px;color:var(--gold)}
+nav a{margin:0 10px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;border:0;cursor:pointer;font-family:inherit;font-weight:800;font-size:16px;padding:12px 24px;border-radius:40px;background:linear-gradient(180deg,#ffe08a,var(--gold) 50%,var(--gold2));color:#2a1a00;box-shadow:0 6px 20px #f2c14e40;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:linear-gradient(180deg,#e0263f,var(--red));color:#fff;box-shadow:0 6px 20px #b3122a55}
+.btn.wa{background:#25d366;color:#fff;box-shadow:0 6px 20px #25d36655}
+/* hero */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;text-align:center;background:url(img/hero.jpg) center/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b1533cc,#0b153388 40%,#0b1533)}
+.hero .wrap{position:relative}
+.ribbon{display:inline-block;background:var(--red);color:#fff;padding:4px 22px;border-radius:4px;letter-spacing:3px;font-weight:700;font-size:14px;border:1px solid var(--gold)}
+.hero h1{font-size:clamp(36px,7vw,72px);font-weight:900;margin:14px 0 6px;line-height:1.2}
+.hero p{font-size:clamp(16px,2.4vw,21px);color:#e8e1cf;max-width:640px;margin:0 auto 26px}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.badges span{background:#ffffff12;border:1px solid #f2c14e44;padding:6px 14px;border-radius:30px;font-size:14px}
+/* sections */
+section{padding:70px 0}
+.st{text-align:center;margin-bottom:36px}
+.st h2{font-size:clamp(28px,4.5vw,42px);font-weight:900}
+.st p{color:var(--mut)}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:26px}
+.card{background:linear-gradient(180deg,var(--navy2),#0a1430);border:1px solid #f2c14e55;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 14px 40px #00000066}
+.card .pic{position:relative;cursor:zoom-in}
+.card .pic img{width:100%;height:300px;object-fit:cover;object-position:top;display:block}
+.card .tag{position:absolute;top:14px;right:14px;background:var(--red);color:#fff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:20px}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-size:26px;font-weight:900}
+.price{display:flex;align-items:baseline;gap:8px}
+.price b{font-size:46px;font-weight:900;line-height:1}
+.price span{color:var(--mut)}
+.inc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:15px}
+.inc li:before{content:"✔ ";color:var(--gold)}
+.shows{display:flex;flex-wrap:wrap;gap:6px}
+.shows span{font-size:13px;background:#b3122a33;border:1px solid #b3122a;padding:2px 10px;border-radius:20px}
+.card .btn{margin-top:auto;text-align:center}
+/* info */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.box{background:#ffffff0a;border:1px solid #ffffff1a;border-radius:16px;padding:22px;text-align:center}
+.box i{font-style:normal;font-size:34px;display:block;margin-bottom:6px}
+.box h4{font-size:18px;color:var(--gold)}
+.box p{color:var(--mut);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{position:relative;background:#ffffff0a;border-radius:16px;padding:26px 20px 20px;border:1px solid #f2c14e33}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-16px;right:20px;width:36px;height:36px;border-radius:50%;background:var(--gold);color:#2a1a00;font-weight:900;display:grid;place-items:center}
+.map{border-radius:18px;overflow:hidden;border:1px solid #f2c14e44;margin-top:26px}
+.map iframe{width:100%;height:320px;border:0;display:block;filter:invert(.9) hue-rotate(180deg)}
+/* faq */
+details{background:#ffffff0a;border:1px solid #ffffff1a;border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mut);margin-top:8px}
+/* footer */
+footer{background:#060d22;padding:40px 0 90px;text-align:center;color:var(--mut);border-top:1px solid #f2c14e33}
+footer b{color:var(--txt)}
+.float{position:fixed;bottom:18px;left:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px #0008;font-size:30px}
+/* modal */
+.modal{position:fixed;inset:0;background:#000b;z-index:50;display:none;align-items:center;justify-content:center;padding:14px}
+.modal.on{display:flex}
+.sheet{background:var(--navy2);border:1px solid var(--gold);border-radius:20px;width:100%;max-width:480px;max-height:94vh;overflow:auto;padding:22px}
+.sheet h3{font-size:22px;margin-bottom:12px}
+.x{float:left;background:none;border:0;color:var(--txt);font-size:28px;cursor:pointer;line-height:1}
+label{display:block;font-size:14px;color:var(--mut);margin:10px 0 4px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid #ffffff30;background:#0b1533;color:var(--txt);font-family:inherit;font-size:16px}
+.pkopt{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pkopt label{margin:0;border:1px solid #ffffff30;border-radius:12px;padding:10px;text-align:center;cursor:pointer;color:var(--txt)}
+.pkopt input{display:none}
+.pkopt input:checked+span{color:var(--gold)}
+.pkopt label:has(input:checked){border-color:var(--gold);background:#f2c14e14}
+.cnt{display:flex;align-items:center;justify-content:space-between;border:1px solid #ffffff30;border-radius:10px;padding:6px 10px}
+.cnt button{width:34px;height:34px;border-radius:50%;border:0;background:var(--gold);font-size:20px;font-weight:900;cursor:pointer}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.total{margin:16px 0;padding:14px;border-radius:12px;background:#f2c14e14;border:1px dashed var(--gold);display:flex;justify-content:space-between;font-size:18px;font-weight:800}
+.lb{position:fixed;inset:0;background:#000e;z-index:60;display:none;align-items:center;justify-content:center;padding:10px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:96vh;border-radius:10px}
+@media(max-width:760px){nav{display:none}.inc{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span>📍 ميناء كاباتاش - إسطنبول</span>
+  <span>🕢 يومياً من 19:30 حتى منتصف الليل</span>
+  <span>💵 الدفع عند الصعود</span>
+  <a href="https://wa.me/905536556680" dir="ltr">📞 +90 553 655 66 80</a>
+</div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#">
+    <img src="img/logo.jpg" alt="شركة الاستكشاف" width="58" height="40" style="border-radius:6px;object-fit:cover">
+    <div><b class="gold">شركة الاستكشاف</b><small>AL ISTIKSHAF TRAVEL</small></div>
+  </a>
+  <nav>
+    <a href="#packages">السهرات</a>
+    <a href="#how">طريقة الحجز</a>
+    <a href="#place">مكان الانطلاق</a>
+    <a href="#faq">أسئلة شائعة</a>
+  </nav>
+  <button class="btn" onclick="openBook()">احجز الآن</button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <span class="ribbon">BOSPHORUS NIGHT CRUISE</span>
+  <h1 class="gold">سهرات البوسفور<br>في إسطنبول</h1>
+  <p>عشاء تركي فاخر على متن اليخت، عروض فنية وموسيقى حية، وإطلالة ساحرة على جسور ومعالم إسطنبول ليلاً.</p>
+  <div class="cta">
+    <button class="btn" onclick="openBook()">احجز سهرتك</button>
+    <a class="btn red" href="#packages">شاهد السهرات</a>
+  </div>
+  <div class="badges">
+    <span>🚐 مواصلات ذهاباً وإياباً</span><span>🍽️ عشاء تركي فاخر</span><span>🎶 عروض فنية</span><span>💳 بدون دفع مسبق</span>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="st"><h2 class="gold">اختر سهرتك</h2><p>سهرتان فقط... اختر اللي بتناسبك</p></div>
+  <div class="pk">
+
+    <div class="card">
+      <div class="pic" onclick="zoom('img/turkish-night.jpg')"><img src="img/turkish-night.jpg" alt="السهرة التركية الفاخرة"><span class="tag">الأكثر طلباً</span></div>
+      <div class="body">
+        <h3 class="gold">السهرة التركية الفاخرة</h3>
+        <div class="price"><b class="gold">1600 ₺</b><span>للشخص الواحد</span></div>
+        <div class="shows"><span>💃 الرقص الشرقي</span><span>🌀 التنورة المصرية</span><span>🥁 فرقة عثمانية</span><span>👯 فلكلور تركي</span></div>
+        <ul class="inc">
+          <li>عشاء تركي فاخر</li><li>مقبلات متنوعة</li><li>كولا ومياه</li><li>صحن فواكه</li><li>مواصلات ذهاباً وإياباً</li><li>موسيقى وعروض فنية</li>
+        </ul>
+        <button class="btn" onclick="openBook('tr')">احجز السهرة التركية</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="pic" onclick="zoom('img/european-night.jpg')"><img src="img/european-night.jpg" alt="سهرة البوسفور الأوروبية"><span class="tag">VIP</span></div>
+      <div class="body">
+        <h3 class="gold">سهرة البوسفور الأوروبية</h3>
+        <div class="price"><b class="gold">2000 ₺</b><span>للشخص الواحد</span></div>
+        <div class="shows"><span>🛳️ يخت فاخر</span><span>🌉 إطلالة الجسور</span><span>💃 عروض راقصة</span></div>
+        <ul class="inc">
+          <li>عشاء تركي فاخر</li><li>مقبلات متنوعة</li><li>مشروبات ساخنة</li><li>كولا ومياه</li><li>صحن فواكه</li><li>مواصلات ذهاباً وإياباً</li>
+        </ul>
+        <button class="btn" onclick="openBook('eu')">احجز السهرة الأوروبية</button>
+      </div>
+    </div>
+
+  </div>
+</div></section>
+
+<section id="how" style="background:#0a1330"><div class="wrap">
+  <div class="st"><h2 class="gold">طريقة الحجز</h2><p>ثلاث خطوات بسيطة</p></div>
+  <div class="steps">
+    <div class="step"><h4>اختر السهرة والتاريخ</h4><p style="color:var(--mut)">حدد السهرة وعدد الأشخاص وعنوان الفندق.</p></div>
+    <div class="step"><h4>أرسل الحجز على واتساب</h4><p style="color:var(--mut)">يوصلنا طلبك فوراً ونأكد لك الحجز.</p></div>
+    <div class="step"><h4>استمتع وادفع عند الصعود</h4><p style="color:var(--mut)">نمر عليك بالفندق، والدفع على اليخت.</p></div>
+  </div>
+</div></section>
+
+<section id="place"><div class="wrap">
+  <div class="st"><h2 class="gold">الموعد ومكان الانطلاق</h2></div>
+  <div class="info">
+    <div class="box"><i>🕢</i><h4>الموعد</h4><p>يومياً من 19:30 حتى منتصف الليل</p></div>
+    <div class="box"><i>📍</i><h4>الانطلاق</h4><p>ميناء كاباتاش - إسطنبول</p></div>
+    <div class="box"><i>🚐</i><h4>المواصلات</h4><p>ذهاباً وإياباً من الفندق مشمولة بالسعر</p></div>
+    <div class="box"><i>🎶</i><h4>الأجواء</h4><p>موسيقى حية وعروض فنية طوال السهرة</p></div>
+  </div>
+  <div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Kabata%C5%9F+Iskelesi+Istanbul&output=embed" title="ميناء كاباتاش"></iframe></div>
+</div></section>
+
+<section id="faq" style="background:#0a1330"><div class="wrap" style="max-width:800px">
+  <div class="st"><h2 class="gold">أسئلة شائعة</h2></div>
+  <details><summary>هل لازم أدفع مسبقاً؟</summary><p>لا، الدفع يكون عند الصعود إلى اليخت.</p></details>
+  <details><summary>هل المواصلات مشمولة؟</summary><p>نعم، المواصلات من الفندق وإليه مشمولة بسعر السهرتين.</p></details>
+  <details><summary>شو الفرق بين السهرتين؟</summary><p>السهرة التركية الفاخرة تركّز على العروض (رقص شرقي، تنورة، فرقة عثمانية، فلكلور تركي). السهرة الأوروبية على يخت فاخر مع مشروبات ساخنة وإطلالة على جسور البوسفور.</p></details>
+  <details><summary>كيف بتأكد الحجز؟</summary><p>بعد ما ترسل الطلب على واتساب، فريقنا بيرد عليك ويأكد الحجز وموعد المرور على الفندق.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b class="gold" style="font-size:22px">شركة الاستكشاف · Al Istikshaf Travel</b></p>
+  <p>للحجز والاستفسار: <a href="https://wa.me/905536556680" dir="ltr"><b>+90 553 655 66 80</b></a></p>
+  <p style="margin-top:10px;font-size:13px">© 2026 شركة الاستكشاف - جميع الحقوق محفوظة</p>
+</div></footer>
+
+<a class="float" href="https://wa.me/905536556680" aria-label="واتساب">💬</a>
+
+<div class="modal" id="book" onclick="if(event.target===this)closeBook()">
+  <div class="sheet">
+    <button class="x" onclick="closeBook()">×</button>
+    <h3 class="gold">احجز سهرتك</h3>
+    <label>السهرة</label>
+    <div class="pkopt">
+      <label><input type="radio" name="pk" value="tr" checked onchange="calc()"><span>التركية الفاخرة<br><b>1600 ₺</b></span></label>
+      <label><input type="radio" name="pk" value="eu" onchange="calc()"><span>الأوروبية<br><b>2000 ₺</b></span></label>
+    </div>
+    <label>التاريخ</label>
+    <input type="date" id="date">
+    <div class="row2">
+      <div><label>عدد الأشخاص</label><div class="cnt"><button onclick="ch(-1)">−</button><b id="n">2</b><button onclick="ch(1)">+</button></div></div>
+      <div><label>الاسم</label><input id="name" placeholder="اسمك"></div>
+    </div>
+    <label>اسم الفندق / العنوان (للمواصلات)</label>
+    <input id="hotel" placeholder="مثال: فندق ... - تقسيم">
+    <label>ملاحظات (اختياري)</label>
+    <textarea id="note" rows="2"></textarea>
+    <div class="total"><span>المجموع</span><span id="tot" class="gold">3200 ₺</span></div>
+    <button class="btn wa" style="width:100%" onclick="send()">إرسال الحجز على واتساب</button>
+    <p style="font-size:13px;color:var(--mut);text-align:center;margin-top:8px">بدون دفع مسبق - الدفع عند الصعود</p>
+  </div>
+</div>
+
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img id="lbi" alt=""></div>
+
+<script>
+const P={tr:{n:'السهرة التركية الفاخرة',p:1600},eu:{n:'سهرة البوسفور الأوروبية',p:2000}};
+let n=2;
+const $=id=>document.getElementById(id);
+const pk=()=>document.querySelector('input[name=pk]:checked').value;
+function calc(){$('n').textContent=n;$('tot').textContent=(P[pk()].p*n).toLocaleString('en')+' ₺'}
+function ch(d){n=Math.max(1,Math.min(50,n+d));calc()}
+function openBook(k){if(k)document.querySelector('input[name=pk][value='+k+']').checked=true;
+  const d=$('date');if(!d.value){const t=new Date();d.min=t.toISOString().slice(0,10);d.value=d.min}
+  calc();$('book').classList.add('on')}
+function closeBook(){$('book').classList.remove('on')}
+function zoom(s){$('lbi').src=s;$('lb').classList.add('on')}
+function send(){
+  const k=pk();
+  const m=['مرحباً، بدي احجز:','🛳️ '+P[k].n,'📅 التاريخ: '+$('date').value,'👥 عدد الأشخاص: '+n,
+    '👤 الاسم: '+($('name').value||'-'),'🏨 الفندق: '+($('hotel').value||'-'),
+    $('note').value?'📝 '+$('note').value:'','💰 المجموع: '+(P[k].p*n)+' ₺'].filter(Boolean).join('\n');
+  window.open('https://wa.me/905536556680?text='+encodeURIComponent(m),'_blank');
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeBook();$('lb').classList.remove('on')}});
+</script>
+</body>
+</html>
