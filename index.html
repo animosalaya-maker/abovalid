@@ -12,7 +12,7 @@
 :root{--bg:#070d1f;--bg2:#0c1530;--card:#101b3b;--gold:#e9c46a;--gold2:#b8862b;--gold3:#fff1c1;--red:#a3122a;--txt:#f5efe0;--mut:#a9a493;--line:#e9c46a33;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden}
+body{font-family:'Cairo','Noto Sans',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden}
 body.ltr{font-family:'Cairo',sans-serif}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
@@ -44,7 +44,7 @@ nav a:hover:after{transform:scaleX(1)}
 .hr{display:flex;align-items:center;gap:10px}
 .lang{position:relative}
 .lang>button{display:flex;align-items:center;gap:6px;background:#ffffff0d;border:1px solid var(--line);color:var(--txt);padding:8px 12px;border-radius:30px;cursor:pointer;font-weight:700;font-size:14px}
-.lang ul{position:absolute;top:120%;inset-inline-end:0;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:170px;display:none;box-shadow:0 20px 50px #000a;z-index:60}
+.lang ul{position:absolute;top:120%;inset-inline-end:0;list-style:none;max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:170px;display:none;box-shadow:0 20px 50px #000a;z-index:60}
 .lang.on ul{display:block}
 .lang li{padding:9px 12px;border-radius:10px;cursor:pointer;display:flex;gap:10px;align-items:center;font-weight:600}
 .lang li:hover,.lang li.act{background:#e9c46a1f;color:var(--gold)}
@@ -296,7 +296,7 @@ input.i:focus,textarea.i:focus{border-color:var(--gold)}
   <nav><a href="#top" data-i="n_home">الرئيسية</a><a href="#packages" data-i="n_pk">السهرات</a><a href="#route" data-i="n_route">البرنامج</a><a href="#gallery" data-i="n_gal">المعرض</a><a href="#faq" data-i="n_faq">الأسئلة</a></nav>
   <div class="hr">
     <div class="lang" id="lang"><button onclick="this.parentNode.classList.toggle('on')"><span id="lflag">🇸🇦</span><span id="lcode">AR</span> ▾</button>
-      <ul><li data-l="ar">🇸🇦 العربية</li><li data-l="tr">🇹🇷 Türkçe</li><li data-l="en">🇬🇧 English</li></ul></div>
+      <ul><li data-l="ar">🇸🇦 العربية</li><li data-l="tr">🇹🇷 Türkçe</li><li data-l="en">🇬🇧 English</li><li data-l="de">🇩🇪 Deutsch</li><li data-l="ru">🇷🇺 Русский</li><li data-l="es">🇪🇸 Español</li><li data-l="fr">🇫🇷 Français</li><li data-l="it">🇮🇹 Italiano</li><li data-l="uk">🇺🇦 Українська</li><li data-l="pl">🇵🇱 Polski</li><li data-l="ro">🇷🇴 Română</li><li data-l="bg">🇧🇬 Български</li><li data-l="fa">🇮🇷 فارسی</li><li data-l="ur">🇵🇰 اردو</li><li data-l="hi">🇮🇳 हिन्दी</li><li data-l="zh">🇨🇳 中文</li><li data-l="ja">🇯🇵 日本語</li><li data-l="ko">🇰🇷 한국어</li><li data-l="id">🇮🇩 Indonesia</li><li data-l="ms">🇲🇾 Malaysia</li><li data-l="pt">🇵🇹 Português</li><li data-l="nl">🇳🇱 Nederlands</li><li data-l="cs">🇨🇿 Čeština</li><li data-l="hu">🇭🇺 Magyar</li><li data-l="sv">🇸🇪 Svenska</li><li data-l="da">🇩🇰 Dansk</li><li data-l="no">🇳🇴 Norsk</li><li data-l="fi">🇫🇮 Suomi</li><li data-l="sk">🇸🇰 Slovenčina</li><li data-l="el">🇬🇷 Ελληνικά</li><li data-l="sl">🇸🇮 Slovenščina</li><li data-l="lv">🇱🇻 Latviešu</li></ul></div>
     <button class="btn sm hdr-book" onclick="openBook()" data-i="book">احجز الآن</button>
   </div>
 </div></header>
@@ -347,7 +347,7 @@ input.i:focus,textarea.i:focus{border-color:var(--gold)}
       <div class="status" id="tstat"></div>
     </div>
     <div class="gbox">
-      <div class="cnt"><div class="lb"><b data-i="adults">البالغين</b><small data-i="a_age">10 سنوات وأكثر</small></div><div class="sp"><button onclick="qa('a',-1)">−</button><span class="va">2</span><button onclick="qa('a',1)">+</button></div></div>
+      <div class="cnt"><div class="lb"><b data-i="adults">البالغين</b><small data-i="a_age">10 سنوات وأكثر</small></div><div class="sp"><button onclick="qa('a',-1)">−</button><span class="va">1</span><button onclick="qa('a',1)">+</button></div></div>
       <div class="cnt"><div class="lb"><b data-i="kids">الأطفال</b><small data-i="k_age">من 0 إلى 9 سنوات</small></div><div class="sp"><button onclick="qa('c',-1)">−</button><span class="vc">0</span><button onclick="qa('c',1)">+</button></div></div>
       <div class="agenote" data-i="agenote">0-3 سنوات: مجاناً | 4-9 سنوات: نصف السعر | 10+ سنوات: السعر الكامل</div>
       <button class="btn" style="width:100%;margin-top:14px" onclick="openBook(null,true)" data-i="to_btn">احجز لسهرة الليلة</button>
@@ -501,7 +501,7 @@ input.i:focus,textarea.i:focus{border-color:var(--gold)}
    <!-- 3 guests -->
    <div class="pane" data-s="2">
     <div class="q" data-i="q_g">كم شخص؟</div>
-    <div class="cnt"><div class="lb"><b data-i="adults">البالغين</b><small data-i="a_age">10 سنوات وأكثر</small></div><div class="sp"><button onclick="qa('a',-1)">−</button><span class="va">2</span><button onclick="qa('a',1)">+</button></div></div>
+    <div class="cnt"><div class="lb"><b data-i="adults">البالغين</b><small data-i="a_age">10 سنوات وأكثر</small></div><div class="sp"><button onclick="qa('a',-1)">−</button><span class="va">1</span><button onclick="qa('a',1)">+</button></div></div>
     <div class="cnt"><div class="lb"><b data-i="kids03">أطفال 0-3 سنوات</b><small data-i="free">مجاناً</small></div><div class="sp"><button onclick="qa('b',-1)">−</button><span class="vb">0</span><button onclick="qa('b',1)">+</button></div></div>
     <div class="cnt"><div class="lb"><b data-i="kids49">أطفال 4-9 سنوات</b><small data-i="half">نصف السعر</small></div><div class="sp"><button onclick="qa('c',-1)">−</button><span class="vc">0</span><button onclick="qa('c',1)">+</button></div></div>
     <div class="agenote" data-i="agenote">0-3 سنوات: مجاناً | 4-9 سنوات: نصف السعر | 10+ سنوات: السعر الكامل</div>
@@ -568,10 +568,13 @@ const AR={steps:['السهرة','التاريخ','الأشخاص','اللغة','
 let L='ar';const base={};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 $$('[data-i]').forEach(e=>{if(!(e.dataset.i in base))base[e.dataset.i]=e.innerHTML});
-const tx=k=>L==='ar'?(AR[k]??base[k]):(T[L][k]??base[k]);
-function setLang(l){L=l;document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
- $$('[data-i]').forEach(e=>{const v=l==='ar'?base[e.dataset.i]:T[l][e.dataset.i];if(v!=null)e.innerHTML=v});
- const f={ar:['🇸🇦','AR'],tr:['🇹🇷','TR'],en:['🇬🇧','EN']}[l];$('#lflag').textContent=f[0];$('#lcode').textContent=f[1];
+function tx(k){if(L==='ar')return AR[k]??base[k];const d=T[L]||{};if(k==='L')return d.L||T.en.L;return d[k]??T.en[k]??AR[k]??base[k]}
+const ar=k=>AR[k]??base[k];
+const FL={ar:'🇸🇦',tr:'🇹🇷',en:'🇬🇧',de:'🇩🇪',ru:'🇷🇺',es:'🇪🇸',fr:'🇫🇷',it:'🇮🇹',uk:'🇺🇦',pl:'🇵🇱',ro:'🇷🇴',bg:'🇧🇬',fa:'🇮🇷',ur:'🇵🇰',hi:'🇮🇳',zh:'🇨🇳',ja:'🇯🇵',ko:'🇰🇷',id:'🇮🇩',ms:'🇲🇾',pt:'🇵🇹',nl:'🇳🇱',cs:'🇨🇿',hu:'🇭🇺',sv:'🇸🇪',da:'🇩🇰',no:'🇳🇴',fi:'🇫🇮',sk:'🇸🇰',el:'🇬🇷',sl:'🇸🇮',lv:'🇱🇻'};const RTL=['ar','fa','ur'];const LOC={no:'nb'};
+async function setLang(l){if(l!=='ar'&&!T[l]){try{const r=await fetch('lang/'+l+'.json');T[l]=await r.json()}catch(e){l='en'}}
+ L=l;document.documentElement.lang=l;document.documentElement.dir=RTL.includes(l)?'rtl':'ltr';
+ $$('[data-i]').forEach(e=>{const v=l==='ar'?base[e.dataset.i]:T[l][e.dataset.i];e.innerHTML=v!=null?v:base[e.dataset.i]});
+ $('#lflag').textContent=FL[l]||'🌐';$('#lcode').textContent=l.toUpperCase();
  $$('.lang li').forEach(li=>li.classList.toggle('act',li.dataset.l===l));
  try{localStorage.setItem('lang',l)}catch(e){}
  tick();buildDates();render();}
@@ -579,19 +582,19 @@ $$('.lang li').forEach(li=>li.onclick=()=>{setLang(li.dataset.l);$('#lang').clas
 document.addEventListener('click',e=>{if(!e.target.closest('.lang'))$('#lang').classList.remove('on')});
 
 /* booking state */
-const S={pk:'tr',date:'',a:2,b:0,c:0,gl:'',cm:'wa',step:0};
+const S={pk:'tr',date:'',a:1,b:0,c:0,gl:'',cm:'wa',step:0};
 const N=7;
 function price(){const p=PK[S.pk].p;return p*S.a+Math.round(p/2)*S.c}
 const fmt=n=>n.toLocaleString('en')+' ₺';
-function qa(k,d){S[k]=Math.max(k==='a'?0:0,Math.min(30,S[k]+d));syncQ()}
+function qa(k,d){S[k]=Math.max(k==='a'?1:0,Math.min(30,S[k]+d));syncQ()}
 function syncQ(){$$('.va').forEach(e=>e.textContent=S.a);$$('.vb').forEach(e=>e.textContent=S.b);$$('.vc').forEach(e=>e.textContent=S.c);$('#mtot').textContent=fmt(price())}
 function istNow(){const d=new Date();return new Date(d.getTime()+d.getTimezoneOffset()*6e4+3*36e5)}
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const CUT=18; // آخر حجز لسهرة الليلة الساعة 18:00
 function buildDates(){const box=$('#dates');box.innerHTML='';const n=istNow();let st=n.getHours()>=CUT?1:0;
  for(let i=st;i<st+8;i++){const d=new Date(n);d.setDate(n.getDate()+i);const v=iso(d);
-  const lab=i===0?tx('today'):i===1?tx('tomorrow'):d.toLocaleDateString(L==='ar'?'ar':L,{weekday:'short'});
-  const b=document.createElement('button');b.innerHTML='<small>'+lab+'</small><b>'+d.getDate()+'</b><small>'+d.toLocaleDateString(L==='ar'?'ar':L,{month:'short'})+'</small>';
+  const lab=i===0?tx('today'):i===1?tx('tomorrow'):d.toLocaleDateString(LOC[L]||L,{weekday:'short'});
+  const b=document.createElement('button');b.innerHTML='<small>'+lab+'</small><b>'+d.getDate()+'</b><small>'+d.toLocaleDateString(LOC[L]||L,{month:'short'})+'</small>';
   if(v===S.date)b.classList.add('on');b.onclick=()=>{S.date=v;$('#dpick').value=v;buildDates()};box.appendChild(b)}
  $('#dpick').min=iso(new Date(n.getTime()+(st?864e5:0)))}
 $('#dpick').onchange=e=>{S.date=e.target.value;buildDates()};
@@ -617,7 +620,8 @@ function render(){if(!$('#prog'))return;
   if(S.nt)rows.push([Lb.note,S.nt,1]);
   $('#pass').innerHTML=rows.map(r=>'<div class="'+(r[2]?'full':'')+'"><small>'+r[0]+'</small><b></b></div>').join('');
   $$('#pass b').forEach((b,i)=>b.textContent=rows[i][1]);$('#ptot').textContent=fmt(price())}}
-function msg(){const Lb=tx('L');return [tx('msg'),'🛳️ '+Lb.pkg+': '+tx(PK[S.pk].k).replace(/<[^>]+>/g,''),'📅 '+Lb.date+': '+S.date,'👥 '+Lb.guests+': '+guests(),'🗣️ '+Lb.lang+': '+(S.gl||'-'),'👤 '+Lb.name+': '+S.nm,'📞 '+Lb.phone+': '+S.ph,'🏨 '+Lb.pick+': '+S.ht,S.nt?'📝 '+Lb.note+': '+S.nt:'','💬 '+Lb.via+': '+(S.cm==='wa'?'WhatsApp':'Telegram'),'💰 '+tx('total')+': '+fmt(price())].filter(Boolean).join('\n')}
+function msg(){const Lb=AR.L;let g=S.a+' '+Lb.ad;if(S.b)g+=' + '+S.b+' '+Lb.k+' (0-3)';if(S.c)g+=' + '+S.c+' '+Lb.k+' (4-9)';
+ return [AR.msg,'🛳️ '+Lb.pkg+': '+ar(PK[S.pk].k),'📅 '+Lb.date+': '+S.date,'👥 '+Lb.guests+': '+g,'🗣️ '+Lb.lang+': '+(S.gl||'-'),'👤 '+Lb.name+': '+S.nm,'📞 '+Lb.phone+': '+S.ph,'🏨 '+Lb.pick+': '+S.ht,S.nt?'📝 '+Lb.note+': '+S.nt:'','💬 '+Lb.via+': '+(S.cm==='wa'?'WhatsApp':'Telegram'),'💰 '+ar('total')+': '+fmt(price())].filter(Boolean).join('\n')}
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),3500)}
 async function send(via){const m=msg();
  if(via==='wa'){window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(m),'_blank');return}
